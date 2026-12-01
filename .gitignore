@@ -1,0 +1,11 @@
+# Whitelist: only the paper notebook and the plotted-systems table are tracked.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/01_base.ipynb
+!/01_Data/
+/01_Data/*
+!/01_Data/paperObjects.csv
+.ipynb_checkpoints/
+.DS_Store
